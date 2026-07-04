@@ -1,0 +1,398 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Prata&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Pinyon+Script&family=Great+Vibes&family=Alex+Brush&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-script: "Pinyon Script", "Great Vibes", "Alex Brush", cursive;
+  --font-bodoni: "Bodoni Moda", serif;
+  --font-prata: "Prata", serif;
+  --font-cormorant: "Cormorant Garamond", "Cormorant Infant", "EB Garamond", serif;
+
+  --color-royal-maroon: #7A1F36;
+  --color-burgundy: #8F2942;
+  --color-wine-red: #A12D4D;
+  --color-dusty-rose: #D9B7C5;
+  --color-blush-pink: #F5E7EC;
+  --color-pearl-white: #FFF9F7;
+  --color-warm-ivory: #FFFDFB;
+  --color-champagne-gold: #D8B98C;
+  --color-deep-taupe: #4D3B43;
+}
+
+/* Base style setups */
+body {
+  background-color: #FAF9F6; /* Warm Ivory background */
+  color: #4D3B43; /* Deep Taupe */
+  font-family: "Inter", sans-serif;
+}
+
+/* Elegant Premium Luxury Card */
+.luxury-premium-card {
+  background-color: rgba(250, 246, 242, 0.96); /* Soft Cream */
+  background-image: 
+    radial-gradient(circle at center, rgba(255, 255, 255, 0.8) 0%, rgba(250, 246, 242, 0) 75%),
+    linear-gradient(90deg, rgba(122, 31, 54, 0.005) 1px, transparent 1px),
+    linear-gradient(0deg, rgba(122, 31, 54, 0.005) 1px, transparent 1px);
+  background-size: 100% 100%, 3px 3px, 3px 3px;
+  border: 1px solid rgba(216, 185, 140, 0.35); /* Champagne Gold border */
+  border-radius: 30px;
+  box-shadow: 
+    inset 0 0 35px rgba(122, 31, 54, 0.025),
+    inset 0 2px 10px rgba(122, 31, 54, 0.008),
+    0 30px 70px -15px rgba(122, 31, 54, 0.07),
+    0 0 30px rgba(216, 184, 123, 0.12);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  position: relative;
+  overflow: hidden;
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.luxury-premium-card:hover {
+  border-color: rgba(216, 185, 140, 0.55);
+  box-shadow: 
+    inset 0 0 40px rgba(122, 31, 54, 0.035),
+    inset 0 2px 12px rgba(122, 31, 54, 0.01),
+    0 35px 80px -15px rgba(122, 31, 54, 0.1),
+    0 0 35px rgba(216, 184, 123, 0.18);
+  transform: translateY(-2px);
+}
+
+/* Ultra-Exclusive Mempelai Card (The Focal Point of the invitation) */
+.mempelai-exclusive-card {
+  background-color: #FAF4EE; /* Premium warm Soft Cream, slightly richer than standard card */
+  background-image: 
+    radial-gradient(circle at center, rgba(255, 255, 255, 0.9) 0%, rgba(250, 244, 238, 0) 80%),
+    linear-gradient(90deg, rgba(122, 31, 54, 0.008) 1px, transparent 1px),
+    linear-gradient(0deg, rgba(122, 31, 54, 0.008) 1px, transparent 1px);
+  background-size: 100% 100%, 4px 4px, 4px 4px;
+  border: 1.5px solid rgba(216, 184, 123, 0.45); /* Prominent Champagne Gold border */
+  border-radius: 32px;
+  box-shadow: 
+    inset 0 0 40px rgba(216, 184, 123, 0.08), /* Inner Champagne Gold glow */
+    inset 0 2px 12px rgba(122, 31, 54, 0.01),
+    0 35px 80px -15px rgba(122, 31, 54, 0.08), /* Warm elegant velvet shadows */
+    0 0 35px rgba(216, 184, 123, 0.15); /* Soft external gold glow */
+  position: relative;
+  overflow: hidden;
+  transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.mempelai-exclusive-card:hover {
+  border-color: rgba(216, 184, 123, 0.7);
+  box-shadow: 
+    inset 0 0 50px rgba(216, 184, 123, 0.18),
+    inset 0 2px 18px rgba(122, 31, 54, 0.02),
+    0 45px 90px -15px rgba(122, 31, 54, 0.12),
+    0 0 45px rgba(216, 184, 123, 0.25);
+  transform: translateY(-4px);
+}
+
+/* Beautiful Elegant Corner Flower SVGs */
+.corner-floral-tl {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 130px;
+  height: 130px;
+  opacity: 0.15;
+  pointer-events: none;
+  mix-blend-multiply: normal;
+  transform-origin: top left;
+}
+
+.corner-floral-br {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 130px;
+  height: 130px;
+  opacity: 0.15;
+  pointer-events: none;
+  mix-blend-multiply: normal;
+  transform-origin: bottom right;
+}
+
+/* Grooms Premium Shimmer and spotlight effects */
+@keyframes luxuryNameShimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.luxury-mempelai-shimmer {
+  background: linear-gradient(
+    90deg,
+    #7A1F36 0%,
+    #7A1F36 35%,
+    #D8B87B 50%,
+    #7A1F36 65%,
+    #7A1F36 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: luxuryNameShimmer 8s cubic-bezier(0.25, 1, 0.5, 1) infinite;
+}
+
+.luxury-mempelai-exclusive-shimmer {
+  background: linear-gradient(
+    90deg,
+    #7A1F36 0%,
+    #7A1F36 38%,
+    #E1C38B 50%,
+    #7A1F36 62%,
+    #7A1F36 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #7A1F36; /* Premium royal maroon fallback */
+  animation: luxuryNameShimmer 8s cubic-bezier(0.25, 1, 0.5, 1) infinite;
+}
+
+.luxury-mempelai-glitter-maroon {
+  font-family: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  font-weight: 700;
+  color: #7A1F36; /* Deep Royal Maroon base */
+  text-transform: uppercase;
+  background: linear-gradient(
+    90deg,
+    #7A1F36 0%,
+    #8F2942 25%,
+    #D8B98C 50%,
+    #8F2942 75%,
+    #7A1F36 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0px 1px 1px rgba(122, 31, 54, 0.15));
+  animation: luxuryNameShimmer 6s cubic-bezier(0.25, 1, 0.5, 1) infinite;
+}
+
+/* Editorial Aesthetic design utility classes */
+.font-cormorant {
+  font-family: "Cormorant Garamond", "Cormorant Infant", "EB Garamond", serif;
+}
+
+.font-bodoni {
+  font-family: "Bodoni Moda", serif;
+}
+
+.font-prata {
+  font-family: "Prata", serif;
+}
+
+.font-playfair {
+  font-family: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+}
+
+.font-inter {
+  font-family: "Inter", sans-serif;
+}
+
+.bg-maroon {
+  background-color: #7A1F36;
+}
+
+.text-gold {
+  color: #D8B98C;
+}
+
+.border-gold {
+  border-color: #D8B98C;
+}
+
+.luxury-arch {
+  border-radius: 200px 200px 0 0;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(216, 185, 140, 0.3);
+}
+
+.shadow-luxury {
+  box-shadow: 0 10px 30px rgba(122, 31, 54, 0.1);
+}
+
+/* Marble texture helper overlay */
+.marble-overlay {
+  background-image: radial-gradient(rgba(122, 31, 54, 0.03) 1px, transparent 1px),
+                    radial-gradient(rgba(216, 185, 140, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+}
+
+/* Custom premium styles */
+.luxury-gold-border {
+  border-image: linear-gradient(135deg, #D8B98C, #FFF9F7, #D8B98C) 1;
+}
+
+.luxury-text-gold {
+  background: linear-gradient(135deg, #D8B98C 0%, #f3dfbf 50%, #bca175 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.glassmorphism {
+  background: rgba(255, 253, 251, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(216, 185, 140, 0.25);
+}
+
+.glassmorphism-maroon {
+  background: rgba(122, 31, 54, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(216, 185, 140, 0.35);
+}
+
+/* Custom fade slide transitions */
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 1.2s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Hide scrollbar default */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Luxury Script Font Definition */
+.font-luxury-script {
+  font-family: var(--font-script), "Great Vibes", "Pinyon Script", "Alex Brush", cursive;
+}
+
+/* Light Sweep effect for luxury headings */
+@keyframes lightSweep {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.luxury-light-sweep {
+  background: linear-gradient(
+    90deg,
+    #7A1F36 0%,
+    #7A1F36 35%,
+    #D8B98C 50%,
+    #7A1F36 65%,
+    #7A1F36 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: lightSweep 4s linear infinite;
+}
+
+/* Premium Gold Shimmer (Cartier/Dior style) */
+@keyframes goldShimmer {
+  0% {
+    background-position: -200% center;
+  }
+  30% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.luxury-gold-shimmer {
+  background: linear-gradient(
+    90deg,
+    #4A0E17 0%,
+    #8F2942 35%,
+    #D8B87B 50%,
+    #8F2942 65%,
+    #4A0E17 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: goldShimmer 7.5s ease-in-out infinite;
+  text-shadow: 0 2px 5px rgba(74, 14, 23, 0.15);
+}
+
+.burgundy-gold-shimmer {
+  background: linear-gradient(
+    90deg,
+    #7A1F36 0%,
+    #7A1F36 38%,
+    #FFF5E6 50%,
+    #7A1F36 62%,
+    #7A1F36 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: goldShimmer 6s ease-in-out infinite;
+}
+
+/* Elegant Champagne Gold Shimmer (Pure Gold Shimmer) */
+@keyframes champagneShimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.champagne-gold-shimmer {
+  background: linear-gradient(
+    90deg,
+    #BCA175 0%,
+    #EAD2B0 25%,
+    #FFF5E6 50%,
+    #EAD2B0 75%,
+    #BCA175 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: champagneShimmer 7s ease-in-out infinite;
+  text-shadow: 0 1px 3px rgba(188, 161, 117, 0.2);
+}
+
+/* Cinematic Vignette */
+.cinematic-vignette {
+  background: radial-gradient(circle, transparent 35%, rgba(15, 5, 8, 0.7) 100%);
+  pointer-events: none;
+}
+
+/* Noise Grain */
+.noise-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  opacity: 0.035;
+  pointer-events: none;
+}
+
+/* Rose Gold drop shadow and glow for typography */
+.text-rose-glow {
+  color: #7A1F36;
+  text-shadow: 0 2px 10px rgba(217, 183, 197, 0.45), 0 0 20px rgba(216, 185, 140, 0.15);
+}
+

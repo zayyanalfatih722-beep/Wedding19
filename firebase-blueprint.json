@@ -1,0 +1,39 @@
+{
+  "entities": {
+    "rsvp": {
+      "title": "RSVP",
+      "description": "RSVP and wishes from guests",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "attendance": {
+          "type": "string"
+        },
+        "guestsCount": {
+          "type": "number"
+        },
+        "message": {
+          "type": "string"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "name",
+        "attendance",
+        "guestsCount",
+        "message"
+      ]
+    }
+  },
+  "firestore": {
+    "rsvps": {
+      "schema": "rsvp",
+      "description": "Collection of RSVPs and wishes"
+    }
+  }
+}

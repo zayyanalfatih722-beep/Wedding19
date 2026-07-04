@@ -1,0 +1,22 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Default-deny catch-all
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // RSVPs collection rules
+    match /rsvps/{rsvpId} {
+      // Anyone can read wishes, and anyone can create/write their RSVP
+      allow read, create: if true;
+      // Prevent unauthenticated updates and deletes to protect guest messages
+      allow update, delete: if false;
+    }
+
+    // Global settings collection rules (for background music, etc.)
+    match /settings/{settingId} {
+      allow read, write: if true;
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "ZCC Signature Wedding",
+  "description": "Luxury Royal Maroon Bloom - Undangan Pernikahan Asri & Rizki",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
